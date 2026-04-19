@@ -23,4 +23,4 @@ Interactive Dashboards: Dynamic charts that allow users to explore data trends.
 Predictive Modeling: Real-time prediction based on historical data trends.
 
 🚀 Getting Started
-To learn how to install and run this project locally, please refer to the [README](https://www.google.com/search?q=https://github.com/amalchaaleli-ops/data-insight-hub/blob/main/README.md).
+To learn how to install and run this project locally, please refer to the [README](https://github.com/amalchaaleli-ops/data-insight-hub/blob/main/README.md).
